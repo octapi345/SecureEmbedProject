@@ -4,8 +4,8 @@ Prerequisites: Arduino CLI, USB driver (CH340/CP2102), LLM API key
 
 # Running
 ```bash
-git clone 
-cd AutoEmbed
+git clone https://github.com/octapi345/SecureEmbedProject.git
+cd SecureEmbedProject
 
 # Frontend
 npm install
@@ -20,3 +20,8 @@ npm run dev
 npm run build:win    # Windows
 npm run build:mac    # macOS
 ```
+
+1. Go to **Settings** — configure LLM API key, Arduino CLI path, serial port, and board type
+2. Go to **Task Config** — select components, map pin connections, describe your task in natural language
+3. Toggle Secure Mode switch to turn on security feature
+4. Click **Start Pipeline** 
