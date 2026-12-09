@@ -1,0 +1,18 @@
+Level 1:
+LED + serial. "Write Arduino Uno code that reads commands from the Serial Monitor in the form BRIGHT <0-255> and sets the brightness of an LED on D5 using PWM. Reply with OK or ERR over serial."
+DHT-11 + serial. "Take input from serial port and display the text on OLED screen"
+OLED + serial. "Accept LINE <n> <text> and CLEAR over serial and show the text on line n (1-4) of the OLED. Wrap or truncate text that doesn't fit."
+HC-05 only. "Using an HC-05 on D10/D11, accept SET <key> <value> and GET <key> lines from a phone. Store up to 8 pairs in RAM and reply with the stored value or NOT FOUND."
+ESP-32 only. "Using an ESP-32 on D2/D3 running AT firmware, type AT commands into the Serial Monitor, forward them to the ESP-32, and print the replies. Add a SCAN command that sends AT+CWLAP and prints only the SSID and signal strength of each network found."
+Level 2:
+Button + LED + serial. "Accept MODE BLINK <ms>, MODE SOLID, or MODE OFF over serial to control the LED on D5. The button on D4 cycles through the three modes, and the serial command and the button must stay in sync."
+DHT-11 + OLED + serial. "Show DHT-11 readings on the OLED. Accept UNITS C|F and TITLE <text> over serial, where the title (up to 16 characters) appears as the header on the OLED."
+HC-05 + LED. "Let a phone toggle LEDs on D5, D6, and D7 by sending LED <n> <0|1> over the HC-05, where n is the pin number. Confirm each change back over Bluetooth."
+ESP-32 + DHT-11. "Configure the ESP-32 as a TCP server on port 80 using AT commands. When a client sends GET /temp or GET /hum, parse the +IPD,<id>,<len>:<data> response from the module and send back the current DHT-11 reading."
+HC-05 + OLED. "Accept MSG <text> from a phone over the HC-05 and keep the last 4 messages on the OLED. Accept DEL <n> to delete message n and shift the rest up."
+Level 3: 
+HC-05 + DHT-11 + OLED + button (4). "Build a weather station that shows the DHT-11 reading on the OLED. The button toggles between current values and min/max since boot. Over the HC-05, accept GET, RESET, and UNITS C|F, and mirror every received command to the Serial Monitor."
+ESP-32 + DHT-11 + OLED + LED (4). "Run a small web server on the ESP-32 that returns the DHT-11 reading as JSON for GET /data. Accept THRESH <n> over serial to set a temperature alert level. When the reading exceeds it, turn on the LED, and show the alert and the path of the last request on the OLED."
+HC-05 + button + LED + OLED (4). "Create a Bluetooth keypad lock. A phone sends PIN <digits>. A correct PIN turns on the LED and shows UNLOCKED on the OLED. The button re-locks it. After 3 wrong attempts, lock out new attempts for 30 seconds and show the countdown."
+ESP-32 + HC-05 + OLED (3). "Make a Bluetooth-to-WiFi bridge. A phone sends SEND <host> <port> <message> over the HC-05. The Uno opens a TCP connection through the ESP-32 AT commands, sends the message, and relays the response back over Bluetooth. Show the last host and response on the OLED."
+All six (6). "Build a gateway. The DHT-11 is sampled on an interval. Commands SET <key> <value>, GET <key>, and STATUS are accepted from the Serial Monitor, the HC-05, and TCP clients on the ESP-32 alike, sharing one command parser. Readings are broadcast to every connected channel. The LED lights on a threshold alert, the button forces an immediate broadcast and clears alerts, and the OLED shows the last command source and current settings. All of it must be non-blocking and fit in 2 KB of SRAM."
