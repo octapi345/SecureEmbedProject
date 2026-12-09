@@ -1,6 +1,8 @@
 # SecureEmbedProject
 Extension of Embed Genius tool to generate more secure code
+
 Prerequisites: Arduino CLI, USB driver (CH340/CP2102), LLM API key
+
 See prompts.txt for the Prompts used in testing the application
 
 # Running
