@@ -1,0 +1,29 @@
+{
+  "Adafruit_SH110X.h": [
+    {
+      "name": "display",
+      "description": "Updates the display with the current buffer contents.",
+      "parameters": [],
+      "return_type": "void"
+    },
+    {
+      "name": "begin",
+      "description": "Initializes the SH1106G display.",
+      "parameters": [
+        "uint8_t i2caddr = 0x3C",
+        "bool reset = true"
+      ],
+      "return_type": "bool"
+    },
+    {
+      "name": "begin",
+      "description": "Initializes the SH1107 display.",
+      "parameters": [
+        "uint8_t i2caddr = 0x3C",
+        "bool reset = true"
+      ],
+      "return_type": "bool"
+    }
+  ],
+  "splash.h": []
+}

@@ -1,0 +1,125 @@
+{
+  "OLED_featherwing.ino": {
+    "OLED_featherwing.ino": [
+      {
+        "functionality": "Initializes the SH1107 OLED, displays a splash screen and text, and shows a letter when a FeatherWing button is pressed.",
+        "API": [
+          "begin",
+          "display",
+          "display",
+          "clearDisplay",
+          "display",
+          "setRotation",
+          "setTextSize",
+          "setTextColor",
+          "setCursor",
+          "print",
+          "print",
+          "println",
+          "println",
+          "display",
+          "print",
+          "print",
+          "print",
+          "display"
+        ]
+      }
+    ]
+  },
+  "SH1106_128x64_i2c_QTPY.ino": {
+    "SH1106_128x64_i2c_QTPY.ino": [
+      {
+        "functionality": "Initializes a 128×64 SH1106 OLED over I2C and demonstrates text, geometric shapes, bitmap drawing, display inversion, and animated bitmap icons.",
+        "API": [
+          "begin",
+          "display",
+          "clearDisplay",
+          "drawPixel",
+          "fillCircle",
+          "width",
+          "height",
+          "setTextSize",
+          "setTextColor",
+          "setCursor",
+          "println",
+          "print",
+          "drawBitmap",
+          "invertDisplay",
+          "write",
+          "drawCircle",
+          "fillRect",
+          "drawTriangle",
+          "fillTriangle",
+          "drawRoundRect",
+          "fillRoundRect",
+          "drawRect",
+          "drawLine"
+        ]
+      }
+    ]
+  },
+  "SH1106_128x64_SPi_QTPY.ino": {
+    "SH1106_128x64_SPi_QTPY.ino": [
+      {
+        "functionality": "Demonstrates the SH1106 OLED by drawing shapes, displaying text and a bitmap, inverting the display, and animating bitmap icons.",
+        "API": [
+          "begin",
+          "display",
+          "clearDisplay",
+          "drawPixel",
+          "width",
+          "height",
+          "fillCircle",
+          "setTextSize",
+          "setTextColor",
+          "setCursor",
+          "println",
+          "print",
+          "drawBitmap",
+          "invertDisplay",
+          "write",
+          "drawCircle",
+          "fillRect",
+          "drawTriangle",
+          "fillTriangle",
+          "drawRoundRect",
+          "fillRoundRect",
+          "drawRect",
+          "drawLine"
+        ]
+      }
+    ]
+  },
+  "SH1107_128x128.ino": {
+    "SH1107_128x128.ino": [
+      {
+        "functionality": "Demonstrates the SH1107 OLED by drawing geometric shapes, text, and a bitmap, then animating falling snowflakes.",
+        "API": [
+          "begin",
+          "display",
+          "clearDisplay",
+          "drawPixel",
+          "width",
+          "drawLine",
+          "height",
+          "drawRect",
+          "fillRect",
+          "drawCircle",
+          "fillCircle",
+          "drawRoundRect",
+          "fillRoundRect",
+          "drawTriangle",
+          "fillTriangle",
+          "setTextSize",
+          "setTextColor",
+          "setCursor",
+          "cp437",
+          "write",
+          "println",
+          "print",
+          "drawBitmap"
+        ]
+      }
+    ]
+  }
+}

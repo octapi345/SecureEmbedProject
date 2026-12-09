@@ -1,0 +1,93 @@
+{
+  "BluetoothTonePlayer.h": [
+    {
+      "name": "begin",
+      "description": "Initializes Bluetooth communication at the specified baud rate.",
+      "parameters": [
+        "unsigned long baud = 9600"
+      ],
+      "return_type": "void",
+      "practices": {
+        "API order": "#include <BluetoothTonePlayer.h>; construct the player, then call player.begin(9600) once in setup().",
+        "parameter usage": "Use the HC-05 baud rate; for example, player.begin(9600).",
+        "return value handling": "Returns void; check Bluetooth operation through subsequent player.update() calls and observed behavior."
+      }
+    },
+    {
+      "name": "update",
+      "description": "Processes incoming Bluetooth data and updates player state.",
+      "parameters": [],
+      "return_type": "void",
+      "practices": {
+        "API order": "#include <BluetoothTonePlayer.h>; construct the player and call player.begin() before regularly calling player.update().",
+        "parameter usage": "Call player.update() repeatedly in loop() so incoming Bluetooth data is processed.",
+        "return value handling": "Returns void; it provides no status, so call it continuously and verify effects through player behavior."
+      }
+    },
+    {
+      "name": "playTone",
+      "description": "Plays a tone at the specified frequency and duration.",
+      "parameters": [
+        "unsigned int freq",
+        "unsigned long duration = 0"
+      ],
+      "return_type": "void",
+      "practices": {
+        "API order": "#include <BluetoothTonePlayer.h>; construct the player and call player.begin() before requesting playback.",
+        "parameter usage": "Specify frequency in Hz and duration in milliseconds; for example, player.playTone(440, 500).",
+        "return value handling": "Returns void; use player.stop() to stop playback explicitly when needed."
+      }
+    },
+    {
+      "name": "stop",
+      "description": "Stops the currently playing tone or melody.",
+      "parameters": [],
+      "return_type": "void",
+      "practices": {
+        "API order": "#include <BluetoothTonePlayer.h>; construct the player and initialize it with player.begin() before use.",
+        "parameter usage": "Stop current playback with player.stop(); no arguments are required.",
+        "return value handling": "Returns void; confirm playback has stopped through the resulting audio behavior."
+      }
+    },
+    {
+      "name": "setVolume",
+      "description": "Sets the playback volume.",
+      "parameters": [
+        "uint8_t v"
+      ],
+      "return_type": "void",
+      "practices": {
+        "API order": "#include <BluetoothTonePlayer.h>; construct the player and call player.begin() before setting playback volume.",
+        "parameter usage": "Pass a uint8_t volume value; for example, player.setVolume(5).",
+        "return value handling": "Returns void; no status is provided, so verify the resulting playback level."
+      }
+    },
+    {
+      "name": "addPreset",
+      "description": "Registers a melody under the specified preset ID.",
+      "parameters": [
+        "uint8_t id",
+        "const String &melody"
+      ],
+      "return_type": "void",
+      "practices": {
+        "API order": "#include <BluetoothTonePlayer.h>; construct the player and initialize it with player.begin() before registering presets.",
+        "parameter usage": "Provide an ID and melody string; for example, player.addPreset(1, \"C4,300;D4,300;E4,600\").",
+        "return value handling": "Returns void; no registration status is available, so use the ID with player.playPreset()."
+      }
+    },
+    {
+      "name": "playPreset",
+      "description": "Plays the melody registered with the specified preset ID.",
+      "parameters": [
+        "uint8_t id"
+      ],
+      "return_type": "void",
+      "practices": {
+        "API order": "#include <BluetoothTonePlayer.h>; construct and initialize the player, then register the preset before playing it.",
+        "parameter usage": "Pass the previously registered preset ID; for example, player.playPreset(1).",
+        "return value handling": "Returns void; use player.stop() to stop playback and verify output by listening."
+      }
+    }
+  ]
+}

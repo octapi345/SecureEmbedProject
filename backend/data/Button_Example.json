@@ -1,0 +1,136 @@
+{
+  "Button.h": [
+    {
+      "name": "begin",
+      "description": "initializes the button",
+      "parameters": [],
+      "return_type": "void",
+      "practices": {
+        "API order": "#include <Button.h>; construct Button button1(2), then call button1.begin() in setup.",
+        "parameter usage": "No parameters; initialize an instance with button1.begin() after constructing Button button1(2).",
+        "return value handling": "begin() returns void; call it during setup without testing or assigning a result."
+      }
+    },
+    {
+      "name": "read",
+      "description": "reads the button state",
+      "parameters": [],
+      "return_type": "bool",
+      "practices": {
+        "API order": "#include <Button.h>; construct Button button1(2), then call button1.begin() in setup.",
+        "parameter usage": "No parameters; read an initialized instance with button1.read(), for example inside an if condition.",
+        "return value handling": "Use the bool result in a condition; compare with Button::PRESSED to distinguish pressed from released."
+      }
+    },
+    {
+      "name": "toggled",
+      "description": "checks if button state toggled",
+      "parameters": [],
+      "return_type": "bool",
+      "practices": {
+        "API order": "#include <Button.h>; construct Button button1(2), then call button1.begin() in setup.",
+        "parameter usage": "No parameters; check an initialized instance with if (button1.toggled()) to handle state changes.",
+        "return value handling": "Test the bool result; true means the state changed, while false means no toggle was detected."
+      }
+    },
+    {
+      "name": "pressed",
+      "description": "checks if button is pressed",
+      "parameters": [],
+      "return_type": "bool",
+      "practices": {
+        "API order": "#include <Button.h>; construct Button button1(2), then call button1.begin() in setup.",
+        "parameter usage": "No parameters; detect a press with if (button1.pressed()) after initializing the button.",
+        "return value handling": "Use the bool result as a condition; handle the press when true and avoid treating it as a return code."
+      }
+    },
+    {
+      "name": "released",
+      "description": "checks if button is released",
+      "parameters": [],
+      "return_type": "bool",
+      "practices": {
+        "API order": "#include <Button.h>; construct Button button1(2), then call button1.begin() in setup.",
+        "parameter usage": "No parameters; detect release with if (button1.released()) after initializing the button.",
+        "return value handling": "Use the bool result as a condition; handle the release when true and avoid treating it as a return code."
+      }
+    },
+    {
+      "name": "has_changed",
+      "description": "checks if button state changed",
+      "parameters": [],
+      "return_type": "bool",
+      "practices": {
+        "API order": "#include <Button.h>; construct Button button1(2), then call button1.begin() in setup.",
+        "parameter usage": "No parameters; check for a state change with if (button1.has_changed()) after initialization.",
+        "return value handling": "Test the bool result; true indicates a changed state, while false indicates no change."
+      }
+    },
+    {
+      "name": "begin",
+      "description": "initializes the button",
+      "parameters": [],
+      "return_type": "void",
+      "practices": {
+        "API order": "Include <Button.h>, construct Button button(2), then call button.begin() in setup before reading button state.",
+        "parameter usage": "No parameters; initialize with button.begin() after constructing Button button(2).",
+        "return value handling": "Returns void; do not check a return value."
+      }
+    },
+    {
+      "name": "read",
+      "description": "reads the button state",
+      "parameters": [],
+      "return_type": "bool",
+      "practices": {
+        "API order": "Include <Button.h>, construct Button button(2), then call button.begin() in setup before reading button state.",
+        "parameter usage": "No parameters; use `bool state = button.read();` after initialization.",
+        "return value handling": "Returns bool; store or test the button state as needed."
+      }
+    },
+    {
+      "name": "toggled",
+      "description": "checks if button state toggled",
+      "parameters": [],
+      "return_type": "bool",
+      "practices": {
+        "API order": "Include <Button.h>, construct Button button(2), then call button.begin() in setup before reading button state.",
+        "parameter usage": "No parameters; use `if (button.toggled()) { /* handle toggle */ }` after initialization.",
+        "return value handling": "Returns bool; use the result to check whether the button state toggled."
+      }
+    },
+    {
+      "name": "pressed",
+      "description": "checks if button is pressed",
+      "parameters": [],
+      "return_type": "bool",
+      "practices": {
+        "API order": "Include <Button.h>, construct Button button(2), then call button.begin() in setup before reading button state.",
+        "parameter usage": "No parameters; use `if (button.pressed()) { /* handle press */ }` after initialization.",
+        "return value handling": "Returns bool; use the result to check whether the button is pressed."
+      }
+    },
+    {
+      "name": "released",
+      "description": "checks if button is released",
+      "parameters": [],
+      "return_type": "bool",
+      "practices": {
+        "API order": "Include <Button.h>, construct Button button(2), then call button.begin() in setup before reading button state.",
+        "parameter usage": "No parameters; use `if (button.released()) { /* handle release */ }` after initialization.",
+        "return value handling": "Returns bool; use the result to check whether the button is released."
+      }
+    },
+    {
+      "name": "has_changed",
+      "description": "checks if button state changed",
+      "parameters": [],
+      "return_type": "bool",
+      "practices": {
+        "API order": "Include <Button.h>, construct Button button(2), then call button.begin() in setup before reading button state.",
+        "parameter usage": "No parameters; use `if (button.has_changed()) { /* handle change */ }` after initialization.",
+        "return value handling": "Returns bool; use the result to check whether the button state changed."
+      }
+    }
+  ]
+}

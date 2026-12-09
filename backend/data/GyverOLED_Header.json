@@ -1,0 +1,307 @@
+{
+  "charMap.h": [],
+  "GyverOLED.h": [
+    {
+      "name": "init",
+      "description": "Initializes the OLED display interface and configuration.",
+      "parameters": [
+        "int sda = 0",
+        "int scl = 0"
+      ],
+      "return_type": "void"
+    },
+    {
+      "name": "clear",
+      "description": "Clears the entire display or buffer.",
+      "parameters": [],
+      "return_type": "void"
+    },
+    {
+      "name": "clear",
+      "description": "Clears a specific rectangular region on the display.",
+      "parameters": [
+        "int x0",
+        "int y0",
+        "int x1",
+        "int y1"
+      ],
+      "return_type": "void"
+    },
+    {
+      "name": "setContrast",
+      "description": "Sets display contrast level.",
+      "parameters": [
+        "uint8_t value"
+      ],
+      "return_type": "void"
+    },
+    {
+      "name": "setPower",
+      "description": "Turns the display power on or off.",
+      "parameters": [
+        "bool mode"
+      ],
+      "return_type": "void"
+    },
+    {
+      "name": "flipH",
+      "description": "Flips the display horizontally.",
+      "parameters": [
+        "bool mode"
+      ],
+      "return_type": "void"
+    },
+    {
+      "name": "invertDisplay",
+      "description": "Inverts display colors.",
+      "parameters": [
+        "bool mode"
+      ],
+      "return_type": "void"
+    },
+    {
+      "name": "flipV",
+      "description": "Flips the display vertically.",
+      "parameters": [
+        "bool mode"
+      ],
+      "return_type": "void"
+    },
+    {
+      "name": "write",
+      "description": "Writes a character or byte to the display.",
+      "parameters": [
+        "uint8_t data"
+      ],
+      "return_type": "size_t"
+    },
+    {
+      "name": "autoPrintln",
+      "description": "Enables or disables automatic line wrapping on write.",
+      "parameters": [
+        "bool mode"
+      ],
+      "return_type": "void"
+    },
+    {
+      "name": "home",
+      "description": "Resets text cursor to top-left corner.",
+      "parameters": [],
+      "return_type": "void"
+    },
+    {
+      "name": "setCursor",
+      "description": "Sets text cursor position by column and row index.",
+      "parameters": [
+        "int x",
+        "int y"
+      ],
+      "return_type": "void"
+    },
+    {
+      "name": "setCursorXY",
+      "description": "Sets text cursor position by pixel coordinates.",
+      "parameters": [
+        "int x",
+        "int y"
+      ],
+      "return_type": "void"
+    },
+    {
+      "name": "setScale",
+      "description": "Sets text font scaling size.",
+      "parameters": [
+        "uint8_t scale"
+      ],
+      "return_type": "void"
+    },
+    {
+      "name": "invertText",
+      "description": "Enables or disables inverted text rendering.",
+      "parameters": [
+        "bool inv"
+      ],
+      "return_type": "void"
+    },
+    {
+      "name": "textMode",
+      "description": "Sets text drawing mode.",
+      "parameters": [
+        "byte mode"
+      ],
+      "return_type": "void"
+    },
+    {
+      "name": "isEnd",
+      "description": "Checks if cursor has passed the last row.",
+      "parameters": [],
+      "return_type": "bool"
+    },
+    {
+      "name": "dot",
+      "description": "Draws a pixel point.",
+      "parameters": [
+        "int x",
+        "int y",
+        "byte fill = 1"
+      ],
+      "return_type": "void"
+    },
+    {
+      "name": "line",
+      "description": "Draws a line between two points.",
+      "parameters": [
+        "int x0",
+        "int y0",
+        "int x1",
+        "int y1",
+        "byte fill = 1"
+      ],
+      "return_type": "void"
+    },
+    {
+      "name": "fastLineH",
+      "description": "Draws a horizontal line efficiently.",
+      "parameters": [
+        "int y",
+        "int x0",
+        "int x1",
+        "byte fill = 1"
+      ],
+      "return_type": "void"
+    },
+    {
+      "name": "fastLineV",
+      "description": "Draws a vertical line efficiently.",
+      "parameters": [
+        "int x",
+        "int y0",
+        "int y1",
+        "byte fill = 1"
+      ],
+      "return_type": "void"
+    },
+    {
+      "name": "rect",
+      "description": "Draws a rectangle.",
+      "parameters": [
+        "int x0",
+        "int y0",
+        "int x1",
+        "int y1",
+        "byte fill = 1"
+      ],
+      "return_type": "void"
+    },
+    {
+      "name": "roundRect",
+      "description": "Draws a rectangle with rounded corners.",
+      "parameters": [
+        "int x0",
+        "int y0",
+        "int x1",
+        "int y1",
+        "byte fill = OLED_FILL"
+      ],
+      "return_type": "void"
+    },
+    {
+      "name": "circle",
+      "description": "Draws a circle.",
+      "parameters": [
+        "int x",
+        "int y",
+        "int radius",
+        "byte fill = OLED_FILL"
+      ],
+      "return_type": "void"
+    },
+    {
+      "name": "bezier",
+      "description": "Draws a Bezier curve.",
+      "parameters": [
+        "int* arr",
+        "uint8_t size",
+        "uint8_t dense",
+        "uint8_t fill = 1"
+      ],
+      "return_type": "void"
+    },
+    {
+      "name": "drawBitmap",
+      "description": "Draws a bitmap array stored in memory.",
+      "parameters": [
+        "int x",
+        "int y",
+        "const uint8_t* frame",
+        "int width",
+        "int height",
+        "uint8_t invert = 0",
+        "byte mode = 0"
+      ],
+      "return_type": "void"
+    },
+    {
+      "name": "fill",
+      "description": "Fills display or buffer with specified byte value.",
+      "parameters": [
+        "uint8_t data"
+      ],
+      "return_type": "void"
+    },
+    {
+      "name": "drawByte",
+      "description": "Draws a single byte column.",
+      "parameters": [
+        "uint8_t data"
+      ],
+      "return_type": "void"
+    },
+    {
+      "name": "drawBytes",
+      "description": "Draws an array of byte columns.",
+      "parameters": [
+        "uint8_t* data",
+        "byte size"
+      ],
+      "return_type": "void"
+    },
+    {
+      "name": "update",
+      "description": "Sends full buffer contents to display.",
+      "parameters": [],
+      "return_type": "void"
+    },
+    {
+      "name": "update",
+      "description": "Sends specific region of buffer to display.",
+      "parameters": [
+        "int x0",
+        "int y0",
+        "int x1",
+        "int y1"
+      ],
+      "return_type": "void"
+    },
+    {
+      "name": "createBuffer",
+      "description": "Allocates a dynamic local drawing buffer region.",
+      "parameters": [
+        "int x0",
+        "int y0",
+        "int x1",
+        "int y1",
+        "byte fill = 0"
+      ],
+      "return_type": "bool"
+    },
+    {
+      "name": "sendBuffer",
+      "description": "Sends allocated local buffer to display and frees memory.",
+      "parameters": [],
+      "return_type": "void"
+    }
+  ],
+  "icons_7x7.h": [],
+  "icons_8x8.h": []
+}

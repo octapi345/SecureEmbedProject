@@ -1,0 +1,58 @@
+{
+  "BluetoothTonePlayer.h": [
+    {
+      "name": "begin",
+      "description": "Initializes Bluetooth communication at the specified baud rate.",
+      "parameters": [
+        "unsigned long baud = 9600"
+      ],
+      "return_type": "void"
+    },
+    {
+      "name": "update",
+      "description": "Processes incoming Bluetooth data and updates player state.",
+      "parameters": [],
+      "return_type": "void"
+    },
+    {
+      "name": "playTone",
+      "description": "Plays a tone at the specified frequency and duration.",
+      "parameters": [
+        "unsigned int freq",
+        "unsigned long duration = 0"
+      ],
+      "return_type": "void"
+    },
+    {
+      "name": "stop",
+      "description": "Stops the currently playing tone or melody.",
+      "parameters": [],
+      "return_type": "void"
+    },
+    {
+      "name": "setVolume",
+      "description": "Sets the playback volume.",
+      "parameters": [
+        "uint8_t v"
+      ],
+      "return_type": "void"
+    },
+    {
+      "name": "addPreset",
+      "description": "Registers a melody under the specified preset ID.",
+      "parameters": [
+        "uint8_t id",
+        "const String &melody"
+      ],
+      "return_type": "void"
+    },
+    {
+      "name": "playPreset",
+      "description": "Plays the melody registered with the specified preset ID.",
+      "parameters": [
+        "uint8_t id"
+      ],
+      "return_type": "void"
+    }
+  ]
+}

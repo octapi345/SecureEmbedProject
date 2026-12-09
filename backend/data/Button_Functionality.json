@@ -1,0 +1,30 @@
+{
+  "basic_usage.ino": {
+    "basic_usage.ino": [
+      {
+        "functionality": "initializes three buttons and prints messages to the serial port when they are pressed, released, or toggled",
+        "API": [
+          "begin",
+          "begin",
+          "begin",
+          "pressed",
+          "released",
+          "toggled",
+          "read"
+        ]
+      }
+    ]
+  },
+  "hold_button.ino": {
+    "hold_button.ino": [
+      {
+        "functionality": "toggles the LED once when the button is held for a full second and reports how long the button is held every 500 milliseconds",
+        "API": [
+          "begin",
+          "pressed_for",
+          "held_time"
+        ]
+      }
+    ]
+  }
+}

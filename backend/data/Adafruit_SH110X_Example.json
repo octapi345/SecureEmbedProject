@@ -1,0 +1,160 @@
+{
+  "Adafruit_SH110X.h": [
+    {
+      "name": "display",
+      "description": "Updates the display with the current buffer contents.",
+      "parameters": [],
+      "return_type": "void",
+      "practices": {
+        "API order": "Include <Adafruit_SH110X.h>; construct the display and call begin(...) successfully before updating its buffer.",
+        "parameter usage": "Example: display.println(\"Hello\"); display.display(); sends buffered content to the screen.",
+        "return value handling": "Returns void; do not test a result. Call display() after drawing or clearing to refresh hardware."
+      }
+    },
+    {
+      "name": "begin",
+      "description": "Initializes the SH1106G display.",
+      "parameters": [
+        "uint8_t i2caddr = 0x3C",
+        "bool reset = true"
+      ],
+      "return_type": "bool",
+      "practices": {
+        "API order": "Include <Adafruit_SH110X.h>; construct an SH1106G object, then call begin() during setup before display operations.",
+        "parameter usage": "Example: display.begin(0x3C, true); use the panel's I2C address and enable reset when hardware reset is available.",
+        "return value handling": "Check the bool result; proceed only when true, and report or retry initialization failure rather than assuming success."
+      }
+    },
+    {
+      "name": "begin",
+      "description": "Initializes the SH1107 display.",
+      "parameters": [
+        "uint8_t i2caddr = 0x3C",
+        "bool reset = true"
+      ],
+      "return_type": "bool",
+      "practices": {
+        "API order": "Include <Adafruit_SH110X.h>; construct an Adafruit_SH1107 object, then call begin() during setup before display operations.",
+        "parameter usage": "Example: display.begin(0x3C, true); use the panel's I2C address and enable reset when hardware reset is available.",
+        "return value handling": "Check the bool result; proceed only when true, and report or retry initialization failure rather than assuming success."
+      }
+    },
+    {
+      "name": "display",
+      "description": "Updates the display with the current buffer contents.",
+      "parameters": [],
+      "return_type": "void",
+      "practices": {
+        "API order": "Include <Adafruit_SH110X.h>; initialize with begin() before drawing, then call display() to show buffer changes.",
+        "parameter usage": "No parameters; after drawing, call display.display(); to update the hardware.",
+        "return value handling": "Returns void; no return value to check."
+      }
+    },
+    {
+      "name": "begin",
+      "description": "Initializes the SH1106G display.",
+      "parameters": [
+        "uint8_t i2caddr = 0x3C",
+        "bool reset = true"
+      ],
+      "return_type": "bool",
+      "practices": {
+        "API order": "Include <Wire.h> and <Adafruit_SH110X.h>; construct Adafruit_SH1106G, then call begin() before display operations.",
+        "parameter usage": "Pass the display's I2C address and reset option, e.g. display.begin(0x3C, true);",
+        "return value handling": "Check the bool result; if false, handle initialization failure before drawing or calling display()."
+      }
+    },
+    {
+      "name": "begin",
+      "description": "Initializes the SH1107 display.",
+      "parameters": [
+        "uint8_t i2caddr = 0x3C",
+        "bool reset = true"
+      ],
+      "return_type": "bool",
+      "practices": {
+        "API order": "Include <Wire.h> and <Adafruit_SH110X.h>; construct the SH1107 driver, then call begin() before display operations.",
+        "parameter usage": "Pass the display's I2C address and reset option, e.g. display.begin(0x3C, true);",
+        "return value handling": "Check the bool result; if false, handle initialization failure before drawing or calling display()."
+      }
+    },
+    {
+      "name": "display",
+      "description": "Updates the display with the current buffer contents.",
+      "parameters": [],
+      "return_type": "void",
+      "practices": {
+        "API order": "Include <Adafruit_SH110X.h>, construct the display, then call begin() successfully before drawing or displaying.",
+        "parameter usage": "Example: drawPixel(10, 10, SH110X_WHITE); then call display.display() to flush buffered changes.",
+        "return value handling": "Returns void; do not test a result. Call after drawing to send the buffer to hardware."
+      }
+    },
+    {
+      "name": "begin",
+      "description": "Initializes the SH1106G display.",
+      "parameters": [
+        "uint8_t i2caddr = 0x3C",
+        "bool reset = true"
+      ],
+      "return_type": "bool",
+      "practices": {
+        "API order": "Include <Adafruit_SH110X.h>, construct an Adafruit_SH1106G object, then call begin() before drawing.",
+        "parameter usage": "I2C example: display.begin(0x3C, true); for SPI, the sample uses display.begin(0, true).",
+        "return value handling": "Check the bool result; proceed only on true, and report or retry initialization failure."
+      }
+    },
+    {
+      "name": "begin",
+      "description": "Initializes the SH1107 display.",
+      "parameters": [
+        "uint8_t i2caddr = 0x3C",
+        "bool reset = true"
+      ],
+      "return_type": "bool",
+      "practices": {
+        "API order": "Include <Adafruit_SH110X.h>, construct an Adafruit_SH1107 object, then call begin() before drawing.",
+        "parameter usage": "Example: display.begin(0x3C, true); use the display's configured I2C address and enable reset when needed.",
+        "return value handling": "Check the bool result; proceed only on true, and report or retry initialization failure."
+      }
+    },
+    {
+      "name": "display",
+      "description": "Updates the display with the current buffer contents.",
+      "parameters": [],
+      "return_type": "void",
+      "practices": {
+        "API order": "Include <Wire.h>, <Adafruit_GFX.h>, and <Adafruit_SH110X.h>; construct the display and call begin() before drawing.",
+        "parameter usage": "After drawing to the buffer, call display.display() to show the updated contents.",
+        "return value handling": "The function returns void; do not assign a result. Call it after drawing changes you want visible."
+      }
+    },
+    {
+      "name": "begin",
+      "description": "Initializes the SH1106G display.",
+      "parameters": [
+        "uint8_t i2caddr = 0x3C",
+        "bool reset = true"
+      ],
+      "return_type": "bool",
+      "practices": {
+        "API order": "Include <Wire.h>, <Adafruit_GFX.h>, and <Adafruit_SH110X.h>; construct an SH1106G object, then call begin() before drawing.",
+        "parameter usage": "For an OLED at I2C address 0x3D with reset enabled, call display.begin(0x3D, true).",
+        "return value handling": "Check the bool result: proceed only when begin() succeeds; handle false as an initialization failure."
+      }
+    },
+    {
+      "name": "begin",
+      "description": "Initializes the SH1107 display.",
+      "parameters": [
+        "uint8_t i2caddr = 0x3C",
+        "bool reset = true"
+      ],
+      "return_type": "bool",
+      "practices": {
+        "API order": "Include <Wire.h>, <Adafruit_GFX.h>, and <Adafruit_SH110X.h>; construct an SH1107 object, then call begin() before drawing.",
+        "parameter usage": "For an OLED at I2C address 0x3D with reset enabled, call display.begin(0x3D, true).",
+        "return value handling": "Check the bool result: proceed only when begin() succeeds; handle false as an initialization failure."
+      }
+    }
+  ]
+}

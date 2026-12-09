@@ -1,0 +1,13 @@
+{
+  "BluetoothToneDemo.ino": {
+    "BluetoothToneDemo.ino": [
+      {
+        "functionality": "initializes the Bluetooth tone player, displays supported commands over Serial, and continuously updates the player",
+        "API": [
+          "begin",
+          "update"
+        ]
+      }
+    ]
+  }
+}
